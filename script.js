@@ -25,6 +25,9 @@
   var mModo = document.getElementById('m-modo');
   var mReco = document.getElementById('m-reco');
   var mWa = document.getElementById('m-wa');
+  var mU1 = document.getElementById('m-u1');
+  var mU6 = document.getElementById('m-u6');
+  var mU12 = document.getElementById('m-u12');
   var lastFocused = null;
 
   function openModal(id) {
@@ -37,6 +40,9 @@
     mPara.textContent = p.para;
     mModo.textContent = p.modo;
     mReco.textContent = p.reco;
+    if (mU1) mU1.textContent = p.u1;
+    if (mU6) mU6.textContent = p.u6;
+    if (mU12) mU12.textContent = p.u12;
     mWa.href = p.wa;
     lastFocused = document.activeElement;
     modal.hidden = false;
